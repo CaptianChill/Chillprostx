@@ -10,3 +10,4 @@ Files required at repository root:
 - assets/chill-pros-logo.jpg
 
 This is a full-screen responsive PWA prototype for iPhone, iPad, and laptop. The real production upgrade needs Firebase/Supabase for database, login, photos, payments, GPS logs, and QuickBooks API.
+
