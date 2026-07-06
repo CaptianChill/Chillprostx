@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#030914" />
+  <title>Chill Pros Service Suite</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/chill-pros-logo.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar admin-only">
+      <div class="brand-stack"><img src="assets/chill-pros-logo.jpg" alt="Chill Pros Logo"><div><b>Chill Pros</b><span>Service Suite</span></div></div>
+      <button class="nav active" data-view="dashboard">Dashboard</button>
+      <button class="nav" data-view="dispatch">Dispatch</button>
+      <button class="nav" data-view="customers">Customers</button>
+      <button class="nav" data-view="quotes">Quotes</button>
+      <button class="nav" data-view="invoices">Invoices</button>
+      <button class="nav" data-view="timeclock">Time Clock</button>
+      <button class="nav" data-view="assets">Assets</button>
+      <button class="nav" data-view="payments">Payments</button>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><img src="assets/chill-pros-logo.jpg" alt="Chill Pros"><span>Service Suite</span></div>
+        <div class="role-toggle"><button class="role active" data-role="tech">Technician</button><button class="role" data-role="office">Office</button><button class="role" data-role="sales">Sales</button><button class="role" data-role="customer">Customer</button></div>
+      </header>
+
+      <section id="login" class="login-screen view show">
+        <div class="login-card glass"><img class="hero-logo" src="assets/chill-pros-logo.jpg" alt="Chill Pros"><h1>Chill Pros Service Suite</h1><p>Simple field operations for technicians, sales, dispatch, and customers.</p><input placeholder="Username / Email"><input placeholder="Password" type="password"><button class="primary enter-app">Sign In</button><small>Prototype mode: tap Sign In to enter.</small></div>
+      </section>
+
+      <section id="dashboard" class="view">
+        <div class="hero glass"><div><p class="eyebrow">Live Operations</p><h1>Today’s Chill Pros Command Center</h1><p>Dispatch, jobs, quotes, invoices, photos, signatures, PM programs, and GPS flow in one clean system.</p></div><img src="assets/chill-pros-logo.jpg" alt="Logo"></div>
+        <div class="grid stats"><div class="card"><b>6</b><span>Open Calls</span></div><div class="card"><b>3</b><span>Techs Active</span></div><div class="card"><b>$4,280</b><span>Quotes Pending</span></div><div class="card"><b>2</b><span>Invoices Ready</span></div></div>
+        <div class="split"><div class="card"><h2>Technician Flow</h2><ul class="flow"><li>Clock in</li><li>Receive job</li><li>GPS route</li><li>Before photos</li><li>Quote</li><li>Invoice</li><li>Signature</li></ul></div><div class="card"><h2>Office / Dispatch Flow</h2><ul class="flow"><li>Create customer</li><li>Add location</li><li>Attach equipment</li><li>Assign tech</li><li>Monitor status</li><li>Review invoice</li></ul></div></div>
+      </section>
+
+      <section id="dispatch" class="view"><h1>Dispatch Board</h1><div class="kanban"><div class="lane"><h3>New Call</h3><div class="job">McDonald’s - Walk-in cooler down<br><small>123 Loop 1604 • Priority High</small><button>Assign Tech</button></div></div><div class="lane"><h3>En Route</h3><div class="job">Burger House - Fryer issue<br><small>GPS active • 18 min ETA</small><button>Open Maps</button></div></div><div class="lane"><h3>Working</h3><div class="job">Joe’s Pizza - Ice machine PM<br><small>Tech Henry clocked in</small><button>View Job</button></div></div></div></section>
+
+      <section id="customers" class="view"><h1>Customer Directory</h1><div class="toolbar"><input placeholder="Search customer, address, phone, asset tag"><button class="primary">New Customer</button></div><div class="customer-card card"><h2>McDonald’s</h2><p>Billing: 123 Business Rd, San Antonio, TX • Phone: 210-555-0188</p><button data-view="assets" class="jump">View Equipment</button><button data-view="dispatch" class="jump">Create Service Call</button></div><div class="customer-card card"><h2>Joe’s Pizza</h2><p>Billing: 456 Elm St, San Antonio, TX • PM Plan: Ice Machine Quarterly</p><button data-view="assets" class="jump">View Equipment</button></div></section>
+
+      <section id="quotes" class="view"><h1>Create Quote</h1><div class="form card"><input placeholder="Customer"><input placeholder="Equipment / Asset"><textarea placeholder="Problem found / repair recommendation"></textarea><div class="photo-row"><button>+ Before Photo</button><button>+ Add Parts</button><button>+ Good / Better / Best</button></div><input placeholder="Quote total"><button class="primary">Send Quote for Approval</button></div></section>
+
+      <section id="invoices" class="view"><h1>Create Invoice</h1><div class="form card"><input placeholder="Customer"><input placeholder="Approved quote #"><textarea placeholder="Work completed"></textarea><div class="photo-row"><button>+ Before Photos</button><button>+ After Photos</button><button>+ Parts Used</button></div><input placeholder="Labor"><input placeholder="Parts"><input placeholder="Invoice Total"><div class="signature">Customer Signature Box</div><button class="primary">Submit Invoice + Send Receipt</button></div></section>
+
+      <section id="timeclock" class="view"><h1>Time Clock</h1><div class="clock-card glass"><div class="big-time" id="time">--:--</div><p>Status: <b id="clockStatus">Clocked Out</b></p><button class="primary" id="clockIn">Clock In</button><button id="clockOut">Clock Out</button><button>Start Break</button><button>End Break</button><p class="note">GPS timestamp will be recorded on the real connected version.</p></div></section>
+
+      <section id="assets" class="view"><h1>Customer Equipment / Asset Tags</h1><div class="asset-grid"><div class="card"><h2>McDonald’s — CP-SA-000001</h2><p>Walk-In Cooler • True • Model GDM-69 • Serial: TRU12345</p><p>Refrigerant: R-404A • Location: Kitchen Back Wall</p><button>Open Asset File</button><button>Generate QR Tag</button></div><div class="card"><h2>Joe’s Pizza — CP-SA-000002</h2><p>Ice Machine • Manitowoc • Serial: ICE777</p><button>Open Asset File</button></div></div></section>
+
+      <section id="payments" class="view"><h1>Payments</h1><div class="card"><h2>QuickBooks Payments Ready</h2><p>Real card, ACH, receipt, and Bank of America deposits must be handled securely through QuickBooks Payments. This prototype shows the customer flow without exposing bank data in the app.</p><button class="primary">Send QuickBooks Invoice Link</button><button>Record Payment</button></div></section>
+    </main>
+
+    <nav class="bottom-nav"><button class="nav active" data-view="dashboard">Home</button><button class="nav" data-view="dispatch">Jobs</button><button class="nav" data-view="customers">Customers</button><button class="nav" data-view="quotes">Quotes</button><button class="nav" data-view="invoices">Invoice</button></nav>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>
