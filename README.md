@@ -1,13 +1,10 @@
-# Chill Pros Service Suite v1 Prototype
-Upload these root files to GitHub Pages. Do not upload the ZIP itself.
+# Retired: Chill Pros Service Suite v1
 
-Files required at repository root:
-- index.html
-- styles.css
-- app.js
-- manifest.json
-- sw.js
-- assets/chill-pros-logo.jpg
+This repository contained an early prototype and is no longer an active Chill Pros product.
 
-This is a full-screen responsive PWA prototype for iPhone, iPad, and laptop. The real production upgrade needs Firebase/Supabase for database, login, photos, payments, GPS logs, and QuickBooks API.
+The canonical employee application is:
 
+- Repository: https://github.com/CaptianChill/chill-pros-operations-center
+- Current approved preview: https://chill-pros-operations-center-git-recovery-pre-7df7c6-chill-pros.vercel.app
+
+Do not develop or deploy new Chill Pros operational features from this repository.
